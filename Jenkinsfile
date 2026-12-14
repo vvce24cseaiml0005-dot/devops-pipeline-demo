@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    IMAGE = "YOUR_DOCKERHUB_USER/devops-demo"
+    IMAGE = "rathod69/devops-demo"
   }
   stages {
     stage('Checkout') {
